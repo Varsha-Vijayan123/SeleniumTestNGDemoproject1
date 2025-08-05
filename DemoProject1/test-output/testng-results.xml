@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-05T22:21:10 IST" name="Default suite" finished-at="2025-08-05T22:21:21 IST" duration-ms="10929">
+    <groups>
+    </groups>
+    <test started-at="2025-08-05T22:21:10 IST" name="Default test" finished-at="2025-08-05T22:21:21 IST" duration-ms="10929">
+      <class name="demopackage1.LoginPage1">
+        <test-method is-config="true" signature="browserIntialisation()[pri:0, instance:demopackage1.LoginPage1@128d2484]" started-at="2025-08-05T22:21:10 IST" name="browserIntialisation" finished-at="2025-08-05T22:21:12 IST" duration-ms="2593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserIntialisation -->
+        <test-method signature="loginBothCorrect()[pri:0, instance:demopackage1.LoginPage1@128d2484]" started-at="2025-08-05T22:21:12 IST" name="loginBothCorrect" finished-at="2025-08-05T22:21:13 IST" duration-ms="423" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBothCorrect -->
+        <test-method is-config="true" signature="browserIntialisation()[pri:0, instance:demopackage1.LoginPage1@128d2484]" started-at="2025-08-05T22:21:13 IST" name="browserIntialisation" finished-at="2025-08-05T22:21:15 IST" duration-ms="2160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserIntialisation -->
+        <test-method signature="loginBothIncorrect()[pri:0, instance:demopackage1.LoginPage1@128d2484]" started-at="2025-08-05T22:21:15 IST" name="loginBothIncorrect" finished-at="2025-08-05T22:21:15 IST" duration-ms="376" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBothIncorrect -->
+        <test-method is-config="true" signature="browserIntialisation()[pri:0, instance:demopackage1.LoginPage1@128d2484]" started-at="2025-08-05T22:21:15 IST" name="browserIntialisation" finished-at="2025-08-05T22:21:17 IST" duration-ms="1775" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserIntialisation -->
+        <test-method signature="loginPasscorrect()[pri:0, instance:demopackage1.LoginPage1@128d2484]" started-at="2025-08-05T22:21:17 IST" name="loginPasscorrect" finished-at="2025-08-05T22:21:18 IST" duration-ms="680" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginPasscorrect -->
+        <test-method is-config="true" signature="browserIntialisation()[pri:0, instance:demopackage1.LoginPage1@128d2484]" started-at="2025-08-05T22:21:18 IST" name="browserIntialisation" finished-at="2025-08-05T22:21:20 IST" duration-ms="2463" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- browserIntialisation -->
+        <test-method signature="loginUserCorrect()[pri:0, instance:demopackage1.LoginPage1@128d2484]" started-at="2025-08-05T22:21:20 IST" name="loginUserCorrect" finished-at="2025-08-05T22:21:21 IST" duration-ms="362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginUserCorrect -->
+      </class> <!-- demopackage1.LoginPage1 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
